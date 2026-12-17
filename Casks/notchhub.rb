@@ -1,6 +1,6 @@
 cask "notchhub" do
-  version "0.4.1"
-  sha256 "d7aefa5241df4082abc9295d8d50858078878f9ab21ae5f74f1374bbd6d85901"
+  version "0.4.2"
+  sha256 "93fd509350955cc6fe28d6e8d011131b335eb5723036af41766b491c3f8f2fdb"
 
   url "https://github.com/ReVax-2007/NotchHub/releases/download/v#{version}/NotchHub-#{version}.dmg"
   name "NotchHub"
